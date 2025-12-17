@@ -1,0 +1,299 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.API\\ProyectoU2.API.csproj": {}
+  },
+  "projects": {
+    "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.API\\ProyectoU2.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.API\\ProyectoU2.API.csproj",
+        "projectName": "ProyectoU2.API",
+        "projectPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.API\\ProyectoU2.API.csproj",
+        "packagesPath": "C:\\Users\\yomon\\.nuget\\packages\\",
+        "outputPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\yomon\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Application\\ProyectoU2.Application.csproj": {
+                "projectPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Application\\ProyectoU2.Application.csproj"
+              },
+              "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Infrastructure\\ProyectoU2.Infrastructure.csproj": {
+                "projectPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Infrastructure\\ProyectoU2.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.18, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.1, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.315/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Application\\ProyectoU2.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Application\\ProyectoU2.Application.csproj",
+        "projectName": "ProyectoU2.Application",
+        "projectPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Application\\ProyectoU2.Application.csproj",
+        "packagesPath": "C:\\Users\\yomon\\.nuget\\packages\\",
+        "outputPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\yomon\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Domain\\ProyectoU2.Domain.csproj": {
+                "projectPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Domain\\ProyectoU2.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.315/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Domain\\ProyectoU2.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Domain\\ProyectoU2.Domain.csproj",
+        "projectName": "ProyectoU2.Domain",
+        "projectPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Domain\\ProyectoU2.Domain.csproj",
+        "packagesPath": "C:\\Users\\yomon\\.nuget\\packages\\",
+        "outputPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\yomon\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.315/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Infrastructure\\ProyectoU2.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Infrastructure\\ProyectoU2.Infrastructure.csproj",
+        "projectName": "ProyectoU2.Infrastructure",
+        "projectPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Infrastructure\\ProyectoU2.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\yomon\\.nuget\\packages\\",
+        "outputPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\yomon\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Application\\ProyectoU2.Application.csproj": {
+                "projectPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Application\\ProyectoU2.Application.csproj"
+              },
+              "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Domain\\ProyectoU2.Domain.csproj": {
+                "projectPath": "D:\\MAESTRIA\\ARQUITECTURA DE APLICACIONES WEB\\Entregas\\ProyectoUnidad2\\ProyectoU2\\ProyectoU2.Domain\\ProyectoU2.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.315/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
